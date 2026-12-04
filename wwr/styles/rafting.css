@@ -298,3 +298,89 @@ th {
     background-color: var(--primary-color);
     color: #fff;
 }
+
+/* --- CONTACT US --- */
+.contact-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+    padding: 20px 0;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 300px;
+    border: 1px solid var(--accent1-color);
+    border-radius: 8px;
+}
+
+.employees {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.employee-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.employee-gallery img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+}
+
+.employee-gallery figcaption {
+    font-size: 14px;
+    margin-top: 6px;
+    font-weight: bold;
+}
+
+.contact-form-section {
+    background-color: #eaf4f6;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.contact-form fieldset {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contact-form button {
+    background-color: var(--secondary-color);
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: flex-start;
+}
